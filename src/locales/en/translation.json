@@ -1,0 +1,260 @@
+{
+    "sidebar": {
+        "dashboard": "Dashboard",
+        "serviceRequests": "Service Requests",
+        "facilities": "Facilities & Activities",
+        "restaurants": "Restaurants & Dining",
+        "events": "Events",
+        "offers": "Offers & Promotions",
+        "promoCodes": "Promo Codes",
+        "notifications": "Notifications & Alerts",
+        "questionnaire": "Questionnaire",
+        "guests": "Guest Management",
+        "adminManagement": "Admin Management",
+        "adminPortal": "Hotel Admin Portal",
+        "logout": "Logout"
+    },
+    "header": {
+        "searchPlaceholder": "Search by Room Number, Guest Name, or Request ID...",
+        "myProfile": "My Profile",
+        "settings": "Settings",
+        "logout": "Logout",
+        "roles": {
+            "superAdmin": "Super Admin",
+            "manager": "Manager",
+            "supervisor": "Supervisor",
+            "staff": "Staff"
+        }
+    },
+    "dashboard": {
+        "title": "Dashboard Overview",
+        "subtitle": "Real-time hotel performance metrics.",
+        "recentRequests": "Recent Service Requests",
+        "viewAll": "View All",
+        "quickActions": "Quick Actions",
+        "table": {
+            "id": "Request ID",
+            "guest": "Guest",
+            "room": "Room",
+            "category": "Category",
+            "status": "Status",
+            "created": "Created",
+            "actions": "Actions",
+            "viewDetails": "View Details",
+            "noRequests": "No requests found matching \"{{query}}\""
+        },
+        "actions": {
+            "manageFacilities": "Manage Facilities",
+            "createOffer": "Create Offer",
+            "createEvent": "Create New Event",
+            "sendNotification": "Send Notification"
+        }
+    },
+    "facilities": {
+        "title": "Facilities",
+        "subtitle": "Manage Hotel Facilities And Amenities",
+        "addBtn": "Add Facility",
+        "searchPlaceholder": "Search by facility name, category, or location...",
+        "showing": "Showing {{count}} Of {{total}} Facilities",
+        "edit": "Edit"
+    },
+    "restaurants": {
+        "title": "Restaurants",
+        "subtitle": "Manage Dining Options And Restaurants",
+        "addBtn": "Add Restaurant",
+        "searchPlaceholder": "Search by restaurant name, category, or location...",
+        "showing": "Showing {{count}} Of {{total}} Restaurants",
+        "edit": "Edit"
+    },
+    "serviceRequests": {
+        "title": "Service Requests",
+        "subtitle": "Manage and track all guest service requests in real-time.",
+        "exportBtn": "Export Report",
+        "searchPlaceholder": "Search by ID, guest, or room...",
+        "table": {
+            "id": "ID",
+            "guest": "Guest",
+            "room": "Room",
+            "category": "Category",
+            "priority": "Priority",
+            "status": "Status",
+            "created": "Created at",
+            "noRequests": "No requests found matching your filters."
+        },
+        "pagination": "Showing {{count}} of {{total}} results",
+        "previous": "Previous",
+        "next": "Next"
+    },
+    "events": {
+        "title": "Events",
+        "subtitle": "Manage Hotel Events And Activities",
+        "addBtn": "Create Event",
+        "searchPlaceholder": "Search by event name, category, or location...",
+        "showing": "Showing {{count}} Of {{total}} Events",
+        "edit": "Edit"
+    },
+    "offers": {
+        "title": "Offers",
+        "subtitle": "Manage Special Offers And Promotions",
+        "addBtn": "Create Offer",
+        "searchPlaceholder": "Search by offer name or promo code...",
+        "showing": "Showing {{count}} Of {{total}} Offers",
+        "code": "Code:",
+        "free": "Free",
+        "edit": "Edit",
+        "form": {
+            "addTitle": "Create Offer",
+            "editTitle": "Edit Offer",
+            "addSubtitle": "Enter the details for the new hotel offer.",
+            "editSubtitle": "Update the details for this special promotion.",
+            "sectionTitle": "Offer Details",
+            "offerTitle": "Offer Title",
+            "offerTitlePlaceholder": "e.g., Spa Day Package",
+            "promoCode": "Promo Code",
+            "promoCodePlaceholder": "e.g., SPAWELL",
+            "validFrom": "Valid From",
+            "validUntil": "Valid Until",
+            "originalPrice": "Original Price",
+            "originalPricePlaceholder": "e.g., 250",
+            "discountedPrice": "price after discount",
+            "discountedPricePlaceholder": "e.g., 140",
+            "offerImage": "Offer Image",
+            "offerImagePlaceholder": "Image URL or filename",
+            "description": "Description",
+            "descriptionPlaceholder": "Explain what's included in this offer...",
+            "backToOffers": "Back to Offers",
+            "cancel": "Cancel",
+            "saveOffer": "Save Offer",
+            "updateOffer": "Update Offer",
+            "createOffer": "Create Offer"
+        }
+    },
+    "promoCodes": {
+        "title": "Promo Codes",
+        "subtitle": "Manage Discount Codes And Promotions",
+        "addBtn": "Create Promo Code",
+        "searchPlaceholder": "Search by code, discount, or valid period...",
+        "showing": "Showing {{count}} Of {{total}} Codes",
+        "table": {
+            "code": "Code",
+            "discount": "Discount",
+            "validFrom": "Valid From",
+            "validUntil": "Valid Until",
+            "usage": "Usage",
+            "status": "Status",
+            "actions": "Actions"
+        },
+        "edit": "Edit"
+    },
+    "notifications": {
+        "title": "Notifications",
+        "subtitle": "Send Push Notifications To Guests",
+        "sendBtn": "Send Notification",
+        "searchPlaceholder": "Search by title or message...",
+        "audience": "Audience",
+        "sentAt": "Sent at: ",
+        "scheduledFor": "Scheduled for: ",
+        "tabs": {
+            "all": "All",
+            "manual": "Manual",
+            "automated": "Automated"
+        }
+    },
+    "questionnaire": {
+        "title": "Questionnaire",
+        "subtitle": "Manage Guest Preference Questions And Monitor Response Insights",
+        "exportBtn": "Export CSV",
+        "lastUpdated": "Last Updated:",
+        "stats": {
+            "totalQuestions": "Total Questions",
+            "totalResponses": "Total Responses",
+            "completionRate": "Completion Rate"
+        },
+        "questions": "Questions & Response Distribution",
+        "countBadge": "{{count}} Questions",
+        "insightsTitle": "Guest Preference Insights",
+        "insightsSubtitle": "Distribution Of Guest Interests Based On Questionnaire Responses",
+        "keyInsight": "Key Insight"
+    },
+    "guests": {
+        "title": "Guest Management",
+        "subtitle": "Register new guests, assign rooms, and manage invitations.",
+        "addBtn": "Add Guest",
+        "subGuestBtn": "Add Sub",
+        "searchPlaceholder": "Search by name, email, or room...",
+        "table": {
+            "guestId": "Guest ID",
+            "name": "Name",
+            "contactInfo": "Contact Info",
+            "room": "Room",
+            "status": "Status",
+            "checkInOut": "Check-in / Out",
+            "actions": "Actions"
+        },
+        "edit": "Edit",
+        "delete": "Delete",
+        "form": {
+            "addTitle": "Add Guest",
+            "addSubtitle": "Register a new guest with comprehensive details.",
+            "editTitle": "Edit Guest",
+            "editSubtitle": "Update guest profile information.",
+            "subGuestFor": "Sub-guest for",
+            "personalInfo": "Personal Information",
+            "fullName": "Full Name",
+            "fullNamePlaceholder": "e.g. Ahmed Mohamed",
+            "idNumber": "ID Number",
+            "idNumberPlaceholder": "e.g. 123456789",
+            "age": "Age",
+            "agePlaceholder": "e.g. 30",
+            "gender": "Gender",
+            "genderMale": "Male",
+            "genderFemale": "Female",
+            "genderOther": "Other",
+            "phone": "Phone Number",
+            "phonePlaceholder": "e.g. +971 50 123 4567",
+            "parentId": "Parent ID (Optional)",
+            "parentIdPlaceholder": "e.g. 1",
+            "accountDetails": "Account Details",
+            "email": "Email Address",
+            "emailPlaceholder": "e.g. guest@email.com",
+            "password": "Password",
+            "preferredLanguage": "Preferred Language",
+            "langEnglish": "English",
+            "langArabic": "Arabic",
+            "virfLink": "Verification Link",
+            "virfLinkPlaceholder": "e.g. https://verify.com/link",
+            "stayDetails": "Stay Details",
+            "roomNumber": "Room Number",
+            "roomNumberPlaceholder": "e.g. 302",
+            "roomCode": "Room Code",
+            "roomCodePlaceholder": "e.g. RM-302",
+            "checkInDate": "Check-in Date",
+            "checkOutDate": "Check-out Date",
+            "bookingType": "Booking Type",
+            "typeOnline": "Online",
+            "typeWalkIn": "Walk-in",
+            "typeCorporate": "Corporate",
+            "createGuestBtn": "Create Guest",
+            "saveChanges": "Save Changes",
+            "cancel": "Cancel",
+            "createSuccess": "Guest created successfully!",
+            "updateSuccess": "Guest updated successfully!"
+        }
+    },
+    "admins": {
+        "title": "Admin Management",
+        "subtitle": "Manage portal administrators and their access levels.",
+        "addBtn": "Add Admin",
+        "searchPlaceholder": "Search by name, email, or role...",
+        "table": {
+            "adminUser": "Admin User",
+            "role": "Role",
+            "department": "Department",
+            "status": "Status",
+            "lastLogin": "Last Login",
+            "actions": "Actions"
+        },
+        "edit": "Edit",
+        "delete": "Delete"
+    }
+}

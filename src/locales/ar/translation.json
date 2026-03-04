@@ -1,0 +1,260 @@
+{
+    "sidebar": {
+        "dashboard": "لوحة القيادة",
+        "serviceRequests": "طلبات الخدمة",
+        "facilities": "المرافق والأنشطة",
+        "restaurants": "المطاعم وتناول الطعام",
+        "events": "الفعاليات",
+        "offers": "العروض والخصومات",
+        "promoCodes": "رموز الخصم",
+        "notifications": "الإشعارات والتنبيهات",
+        "questionnaire": "الاستبيانات",
+        "guests": "إدارة الضيوف",
+        "adminManagement": "إدارة المسؤولين",
+        "adminPortal": "بوابة المشرف",
+        "logout": "تسجيل الخروج"
+    },
+    "header": {
+        "searchPlaceholder": "ابحث برقم الغرفة، اسم الضيف، أو رقم الطلب...",
+        "myProfile": "ملفي الشخصي",
+        "settings": "الإعدادات",
+        "logout": "تسجيل الخروج",
+        "roles": {
+            "superAdmin": "مشرف عام",
+            "manager": "مدير",
+            "supervisor": "مشرف",
+            "staff": "موظف"
+        }
+    },
+    "dashboard": {
+        "title": "نظرة عامة على لوحة القيادة",
+        "subtitle": "مقاييس أداء الفندق في الوقت الحقيقي.",
+        "recentRequests": "طلبات الخدمة الحديثة",
+        "viewAll": "عرض الكل",
+        "quickActions": "إجراءات سريعة",
+        "table": {
+            "id": "رقم الطلب",
+            "guest": "الضيف",
+            "room": "الغرفة",
+            "category": "الفئة",
+            "status": "الحالة",
+            "created": "تاريخ الإنشاء",
+            "actions": "الإجراءات",
+            "viewDetails": "عرض التفاصيل",
+            "noRequests": "لم يتم العثور على طلبات تطابق \"{{query}}\""
+        },
+        "actions": {
+            "manageFacilities": "إدارة المرافق",
+            "createOffer": "إنشاء عرض",
+            "createEvent": "إنشاء فعالية جديدة",
+            "sendNotification": "إرسال إشعار"
+        }
+    },
+    "facilities": {
+        "title": "المرافق والأنشطة",
+        "subtitle": "إدارة مرافق ووسائل راحة الفندق",
+        "addBtn": "إضافة مرفق",
+        "searchPlaceholder": "ابحث باسم المرفق، الفئة، أو الموقع...",
+        "showing": "عرض {{count}} من {{total}} مرافق",
+        "edit": "تعديل"
+    },
+    "restaurants": {
+        "title": "المطاعم وتناول الطعام",
+        "subtitle": "إدارة خيارات تناول الطعام والمطاعم",
+        "addBtn": "إضافة مطعم",
+        "searchPlaceholder": "ابحث باسم المطعم، الفئة، أو الموقع...",
+        "showing": "عرض {{count}} من {{total}} مطاعم",
+        "edit": "تعديل"
+    },
+    "serviceRequests": {
+        "title": "طلبات الخدمة",
+        "subtitle": "إدارة وتتبع جميع طلبات خدمة الضيوف في الوقت الفعلي.",
+        "exportBtn": "تصدير التقرير",
+        "searchPlaceholder": "ابحث برقم الطلب، الضيف، أو الغرفة...",
+        "table": {
+            "id": "رقم الطلب",
+            "guest": "الضيف",
+            "room": "الغرفة",
+            "category": "الفئة",
+            "priority": "الأولوية",
+            "status": "الحالة",
+            "created": "تاريخ الإنشاء",
+            "noRequests": "لم يتم العثور على طلبات تطابق الفلاتر."
+        },
+        "pagination": "عرض {{count}} من {{total}} نتيجة",
+        "previous": "السابق",
+        "next": "التالي"
+    },
+    "events": {
+        "title": "الفعاليات",
+        "subtitle": "إدارة فعاليات وأنشطة الفندق",
+        "addBtn": "إنشاء فعالية",
+        "searchPlaceholder": "ابحث باسم الفعالية، الفئة، أو الموقع...",
+        "showing": "عرض {{count}} من {{total}} فعاليات",
+        "edit": "تعديل"
+    },
+    "offers": {
+        "title": "العروض",
+        "subtitle": "إدارة العروض الخاصة والترويجية",
+        "addBtn": "إنشاء عرض",
+        "searchPlaceholder": "ابحث باسم العرض أو رمز الخصم...",
+        "showing": "عرض {{count}} من {{total}} عروض",
+        "code": "الرمز:",
+        "free": "مجاني",
+        "edit": "تعديل",
+        "form": {
+            "addTitle": "إنشاء عرض",
+            "editTitle": "تعديل العرض",
+            "addSubtitle": "أدخل تفاصيل العرض الفندقي الجديد.",
+            "editSubtitle": "تحديث تفاصيل هذا العرض الخاص.",
+            "sectionTitle": "تفاصيل العرض",
+            "offerTitle": "عنوان العرض",
+            "offerTitlePlaceholder": "مثال: باقة يوم السبا",
+            "promoCode": "رمز الخصم",
+            "promoCodePlaceholder": "مثال: SPAWELL",
+            "validFrom": "صالح من",
+            "validUntil": "صالح حتى",
+            "originalPrice": "السعر الأصلي",
+            "originalPricePlaceholder": "مثال: 250",
+            "discountedPrice": "السعر بعد الخصم",
+            "discountedPricePlaceholder": "مثال: 140",
+            "offerImage": "صورة العرض",
+            "offerImagePlaceholder": "رابط الصورة أو اسم الملف",
+            "description": "الوصف",
+            "descriptionPlaceholder": "اشرح ما يتضمنه هذا العرض...",
+            "backToOffers": "العودة إلى العروض",
+            "cancel": "إلغاء",
+            "saveOffer": "حفظ العرض",
+            "updateOffer": "تحديث العرض",
+            "createOffer": "إنشاء عرض"
+        }
+    },
+    "promoCodes": {
+        "title": "رموز الخصم",
+        "subtitle": "إدارة رموز الخصم والترويج",
+        "addBtn": "إنشاء رمز خصم",
+        "searchPlaceholder": "ابحث بالرمز، الخصم، أو فترة الصلاحية...",
+        "showing": "عرض {{count}} من {{total}} رموز",
+        "table": {
+            "code": "الرمز",
+            "discount": "الخصم",
+            "validFrom": "صالح من",
+            "validUntil": "صالح حتى",
+            "usage": "الاستخدام",
+            "status": "الحالة",
+            "actions": "الإجراءات"
+        },
+        "edit": "تعديل"
+    },
+    "notifications": {
+        "title": "الإشعارات",
+        "subtitle": "إرسال إشعارات الدفع للضيوف",
+        "sendBtn": "إرسال إشعار",
+        "searchPlaceholder": "ابحث بالعنوان أو محتوى الإشعار...",
+        "audience": "الجمهور",
+        "sentAt": "تم الإرسال في: ",
+        "scheduledFor": "مجدول في: ",
+        "tabs": {
+            "all": "الكل",
+            "manual": "يدوي",
+            "automated": "تلقائي"
+        }
+    },
+    "questionnaire": {
+        "title": "الاستبيان",
+        "subtitle": "إدارة أسئلة تفضيلات الضيوف ومراقبة رؤى الردود",
+        "exportBtn": "تصدير CSV",
+        "lastUpdated": "آخر تحديث:",
+        "stats": {
+            "totalQuestions": "إجمالي الأسئلة",
+            "totalResponses": "إجمالي الردود",
+            "completionRate": "معدل الإكمال"
+        },
+        "questions": "الأسئلة وتوزيع الردود",
+        "countBadge": "{{count}} أسئلة",
+        "insightsTitle": "رؤى تفضيلات الضيوف",
+        "insightsSubtitle": "توزيع اهتمامات الضيوف بناءً على ردود الاستبيان",
+        "keyInsight": "رؤية رئيسية"
+    },
+    "guests": {
+        "title": "إدارة الضيوف",
+        "subtitle": "تسجيل ضيوف جدد، تعيين الغرف، وإدارة الدعوات.",
+        "addBtn": "إضافة ضيف",
+        "subGuestBtn": "إضافة ضيف فرعي",
+        "searchPlaceholder": "ابحث بالاسم، البريد الإلكتروني، أو الغرفة...",
+        "table": {
+            "guestId": "رقم الضيف",
+            "name": "الاسم",
+            "contactInfo": "معلومات الاتصال",
+            "room": "الغرفة",
+            "status": "الحالة",
+            "checkInOut": "تسجيل الدخول / الخروج",
+            "actions": "الإجراءات"
+        },
+        "edit": "تعديل",
+        "delete": "حذف",
+        "form": {
+            "addTitle": "إضافة ضيف",
+            "addSubtitle": "تسجيل تفاصيل شاملة لضيف جديد.",
+            "editTitle": "تعديل الضيف",
+            "editSubtitle": "تحديث المعلومات الشخصية للضيف.",
+            "subGuestFor": "ضيف فرعي لـ",
+            "personalInfo": "المعلومات الشخصية",
+            "fullName": "الاسم الكامل",
+            "fullNamePlaceholder": "مثال: أحمد محمد",
+            "idNumber": "رقم الهوية",
+            "idNumberPlaceholder": "مثال: 123456789",
+            "age": "العمر",
+            "agePlaceholder": "مثال: 30",
+            "gender": "الجنس",
+            "genderMale": "ذكر",
+            "genderFemale": "أنثى",
+            "genderOther": "آخر",
+            "phone": "رقم الهاتف",
+            "phonePlaceholder": "مثال: +971 50 123 4567",
+            "parentId": "رقم المعرّف الرئيسي (اختياري)",
+            "parentIdPlaceholder": "مثال: 1",
+            "accountDetails": "تفاصيل الحساب",
+            "email": "البريد الإلكتروني",
+            "emailPlaceholder": "مثال: guest@email.com",
+            "password": "كلمة المرور",
+            "preferredLanguage": "اللغة المفضلة",
+            "langEnglish": "الإنجليزية",
+            "langArabic": "العربية",
+            "virfLink": "رابط التحقق",
+            "virfLinkPlaceholder": "مثال: https://verify.com/link",
+            "stayDetails": "تفاصيل الإقامة",
+            "roomNumber": "رقم الغرفة",
+            "roomNumberPlaceholder": "مثال: 302",
+            "roomCode": "رمز الغرفة",
+            "roomCodePlaceholder": "مثال: RM-302",
+            "checkInDate": "تاريخ تسجيل الدخول",
+            "checkOutDate": "تاريخ تسجيل الخروج",
+            "bookingType": "نوع الحجز",
+            "typeOnline": "عبر الإنترنت",
+            "typeWalkIn": "مباشرة من الفندق",
+            "typeCorporate": "شركات",
+            "createGuestBtn": "إنشاء ضيف",
+            "saveChanges": "حفظ التغييرات",
+            "cancel": "إلغاء",
+            "createSuccess": "تم إنشاء الضيف بنجاح!",
+            "updateSuccess": "تم تحديث الضيف بنجاح!"
+        }
+    },
+    "admins": {
+        "title": "إدارة المسؤولين",
+        "subtitle": "إدارة مسؤولي البوابة ومستويات وصولهم.",
+        "addBtn": "إضافة مسؤول",
+        "searchPlaceholder": "ابحث بالاسم، البريد الإلكتروني، أو الدور...",
+        "table": {
+            "adminUser": "المسؤول",
+            "role": "الدور",
+            "department": "القسم",
+            "status": "الحالة",
+            "lastLogin": "آخر تسجيل دخول",
+            "actions": "الإجراءات"
+        },
+        "edit": "تعديل",
+        "delete": "حذف"
+    }
+}
